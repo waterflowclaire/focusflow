@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-200 font-sans antialiased;
+  }
+}
+
+.bento-card {
+  @apply bg-slate-900 rounded-3xl border border-slate-800 p-6 shadow-xl transition-all duration-300;
+}
+
+.bento-card-hover {
+  @apply hover:border-slate-700 hover:shadow-2xl hover:scale-[1.01];
+}
+
+.timer-text {
+  @apply font-black leading-none tracking-tighter text-white tabular-nums;
+}
+
+.emerald-glow {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
